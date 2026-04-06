@@ -100,12 +100,12 @@ class Program
     static void Main()
     {
         // Encapsulation
-        Console.WriteLine("---- Student ----");
+        Console.WriteLine("Student");
         Student s = new Student { Name = "Palani", Marks = 75 };
         Console.WriteLine($"Name: {s.Name}, Grade: {s.GetGrade()}");
 
         // Inheritance + Polymorphism
-        Console.WriteLine("\n---- Employees ----");
+        Console.WriteLine("\nEmployees");
         Employee emp1 = new FullTimeEmployee { Name = "John", MonthlySalary = 50000 };
         Employee emp2 = new PartTimeEmployee { Name = "Sam", HoursWorked = 20, HourRate = 500 };
 
@@ -113,7 +113,7 @@ class Program
         Console.WriteLine($"{emp2.Name} Salary: {emp2.CalculateSalary()}");
 
         // Polymorphism (Shapes)
-        Console.WriteLine("\n---- Shapes ----");
+        Console.WriteLine("\nShapes");
         List<Shape> shapes = new List<Shape>
         {
             new Circle(),
@@ -126,7 +126,7 @@ class Program
         }
 
         // Interface
-        Console.WriteLine("\n---- Notifications ----");
+        Console.WriteLine("\nNotifications");
         INotification email = new EmailNotification();
         INotification sms = new SMSNotification();
 
